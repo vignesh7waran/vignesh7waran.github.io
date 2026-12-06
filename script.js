@@ -159,9 +159,17 @@
         L('Smart Grid GenAI', GH + 'smart-grid-genai'), ': plain English to SQL with local LLMs. ',
         L('Sovereign AI', GH + 'sovereign-ai'), ': on-premise AI agents and RAG for confidential industrial data (Smart India Hackathon 2026). ',
         L('TDO', GH + 'TDO'), ': full-stack task app, live online. ',
-        L('CLUE', GH + 'CLUE'), ': AI agent that plans my week and emails it. Now building Thittam Ready, a checker that catches document mistakes before Tamil Nadu scholarship applications.'
+        L('CLUE', GH + 'CLUE'), ': AI agent that plans my week and emails it.'
+        L('Thittam Ready', 'https://thittam-ready.onrender.com'), ': live checker for scholarship documents.'
       ],
       next: ['best', 'fullstack', 'achievements']
+    },
+
+    thittam: {
+      label: 'Thittam Ready?',
+      keys: ['thittam', 'scholarship', 'scheme', 'document', 'real world', 'real-world', 'live project', 'gemini'],
+      reply: ['Thittam Ready is a live web app for Tamil Nadu students. Before you apply for a scholarship or government scheme, it checks your documents against the scheme rules with Gemini and points out anything missing or mismatched, so the application is not rejected later. Built and deployed at zero cost on Render with Neon Postgres. ', L('Try it live', 'https://thittam-ready.onrender.com')],
+      next: ['projects', 'llm', 'why']
     },
     fullstack: {
       label: 'Full-stack too?',
