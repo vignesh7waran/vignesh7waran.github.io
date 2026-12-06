@@ -159,10 +159,10 @@
         L('Smart Grid GenAI', GH + 'smart-grid-genai'), ': plain English to SQL with local LLMs. ',
         L('Sovereign AI', GH + 'sovereign-ai'), ': on-premise AI agents and RAG for confidential industrial data (Smart India Hackathon 2026). ',
         L('TDO', GH + 'TDO'), ': full-stack task app, live online. ',
-        L('CLUE', GH + 'CLUE'), ': AI agent that plans my week and emails it.'
+        L('CLUE', GH + 'CLUE'), ': AI agent that plans my week and emails it.',
         L('Thittam Ready', 'https://thittam-ready.onrender.com'), ': live checker for scholarship documents.'
       ],
-      next: ['best', 'fullstack', 'achievements']
+      next: ['thittam', 'best', 'fullstack']
     },
 
     thittam: {
